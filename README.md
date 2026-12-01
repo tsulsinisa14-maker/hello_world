@@ -1,17 +1,15 @@
-# hello_world
+# Hello World Flutter
 
-A new Flutter project.
+Project pertama Flutter berdasarkan Modul 13 (Pendahuluan Flutter).
+Menampilkan teks "Hello world!" menggunakan StatelessWidget.
 
-## Getting Started
+## Screenshot
 
-This project is a starting point for a Flutter application.
+![Hello World](screenshot/pertemuan13.jpeg)
 
-A few resources to get you started if this is your first Flutter project:
+## Cara Menjalankan
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Pastikan Flutter SDK sudah terinstal (`flutter doctor`).
+2. Clone repository ini.
+3. Jalankan `flutter pub get`.
+4. Jalankan `flutter run -d chrome`.
